@@ -4,7 +4,7 @@
 
 ## Working Paper
 
-A companion methodological working paper (*The Entropy Structural Topic Model: Joint Generative Modeling and Statistical Inference for Within-Topic Granularity and Between-Topic Dispersion*) is currently being submitted to a preprint server (arXiv). Once publicly posted, a direct link to the full manuscript and updated citation details will be added here for readers seeking complete mathematical derivations, simulation benchmarks, and empirical analyses.
+A companion methodological working paper (*The Entropy Structural Topic Model: Joint Generative Modeling and Statistical Inference for Within-Topic Granularity and Between-Topic Dispersion*) has been submitted to SocArXiv (OSF Preprints) and is currently undergoing moderation. Once publicly posted, a direct link to the full manuscript, DOI, and updated citation details will be added here for readers seeking complete mathematical derivations, simulation benchmarks, and empirical analyses.
 
 ## Model Overview
 
