@@ -1,3 +1,4 @@
+#define R_NO_REMAP
 #include <stdlib.h>
 #include <R.h>
 #include <Rinternals.h>
