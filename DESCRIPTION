@@ -1,0 +1,42 @@
+Package: ESTM
+Type: Package
+Title: Entropy Structural Topic Model
+Version: 0.1.0
+Authors@R: c(
+    person("Yihuan", "Lin", role = c("aut", "cre"), email = "lyh5812159@gmail.com")
+  )
+URL: https://github.com/Bshps/ESTM
+BugReports: https://github.com/Bshps/ESTM/issues
+Description: Implements the Entropy Structural Topic Model (ESTM)
+    via Laplace-variational Expectation-Maximization. Building on the
+    logistic-normal correlated topic model (Blei and Lafferty, 2007
+    <doi:10.1214/07-AOAS114>) and the structural topic model framework and
+    workflow conventions (Roberts et al., 2016
+    <doi:10.1080/01621459.2016.1141684>; Roberts et al., 2019
+    <doi:10.18637/jss.v091.i02>), ESTM adds two continuous document-level
+    entropy layers: (1) within-topic word granularity via latent
+    inverse-temperature exponential tilting, and (2) between-topic document
+    dispersion via heteroscedastic covariance scaling. Supports unsupervised
+    variational inference, structured covariate priors, posterior uncertainty
+    propagation via GLMs and penalized REML GAMs, cluster-robust covariance,
+    cluster-preserving permutation tests, model-selection diagnostics, and
+    out-of-sample projection.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: en-US
+Depends: R (>= 4.0.0)
+Imports:
+    Matrix,
+    MASS,
+    mgcv,
+    stats,
+    splines,
+    graphics,
+    grDevices,
+    methods,
+    utils
+Suggests:
+    ggplot2,
+    testthat (>= 3.0.0)
+NeedsCompilation: yes
+RoxygenNote: 7.3.2

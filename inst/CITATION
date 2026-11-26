@@ -1,0 +1,10 @@
+citHeader("To cite ESTM in publications, please use:")
+
+bibentry(
+  bibtype  = "Manual",
+  title    = "ESTM: Entropy Structural Topic Model",
+  author   = person("Yihuan", "Lin"),
+  year     = "2026",
+  note     = "R package version 0.1.0",
+  url      = "https://github.com/Bshps/ESTM"
+)
