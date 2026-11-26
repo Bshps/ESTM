@@ -1,6 +1,6 @@
+#include <stdlib.h>
 #include <R.h>
 #include <Rinternals.h>
-#include <stdlib.h>
 #include <R_ext/Rdynload.h>
 
 extern SEXP estm_estep_cpp(

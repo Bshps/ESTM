@@ -1,10 +1,11 @@
-#include <R.h>
-#include <Rinternals.h>
 #include <algorithm>
 #include <cmath>
 #include <vector>
 
 #include "estm_math.h"
+
+#include <R.h>
+#include <Rinternals.h>
 
 using namespace estm;
 
