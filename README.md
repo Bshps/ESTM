@@ -1,12 +1,22 @@
 # ESTM: Entropy Structural Topic Model
 
-**ESTM** is an open-source, clean-room R/C++17 package implementing the **Entropy Structural Topic Model (ESTM)** via Laplace-variational Expectation-Maximization.
+[![R-CMD-check](https://github.com/Bshps/ESTM/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Bshps/ESTM/actions/workflows/R-CMD-check.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
+**ESTM** is an open-source, clean-room R/C++17 package implementing the **Entropy Structural Topic Model (ESTM)** via Laplace-variational Expectation-Maximization. Designed for empirical text analysis across both the **social sciences** (e.g., political communication, policy agendas, corporate disclosures, law, sociology, and economics) and the **natural, biomedical, and computational sciences** (e.g., scientific abstracts, clinical narratives, ecological or technical reports, and online scientific forums), ESTM goes beyond measuring *how much* a document discusses each topic. Under any given topic, it also captures *how* a document speaks—whether in broad, general prose or focused, specialized vocabulary—and *how widely* thematic attention varies across documents and groups, giving researchers richer opportunities to uncover topic–document–corpus patterns.
 
 ## Working Paper
 
 A companion methodological working paper (*The Entropy Structural Topic Model: Joint Generative Modeling and Statistical Inference for Within-Topic Granularity and Between-Topic Dispersion*) has been submitted to SocArXiv (OSF Preprints) and is currently undergoing moderation. Once publicly posted, a direct link to the full manuscript, DOI, and updated citation details will be added here for readers seeking complete mathematical derivations, simulation benchmarks, and empirical analyses.
 
 ## Model Overview
+
+<p align="center">
+  <img src="man/figures/estm_plate_diagram.png" alt="Graphical plate representation of the Entropy Structural Topic Model (ESTM)" width="680">
+</p>
+<p align="center">
+  <em>Figure 1. Graphical plate representation of ESTM. Shaded squares denote observed document covariates, shaded circles denote observed word tokens, unshaded circles denote latent variables, and dashed boxes denote corpus-level global parameters.</em>
+</p>
 
 Traditional topic models (such as LDA, CTM, and STM) model **what** documents discuss through topical prevalence ($`\theta_{d,k}`$), while holding within-topic lexical concentration and between-topic covariance constant across documents. **ESTM** augments logistic-normal structural topic modeling with two continuous, document-level entropy layers:
 
